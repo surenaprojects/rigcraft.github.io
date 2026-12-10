@@ -1,0 +1,15 @@
+{
+  "name": "rigcraft-pc-builder",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static PC builder with compatibility checks, power and bottleneck estimates, and per-game FPS estimates.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build:pages": "node scripts/build-pages.js",
+    "start": "node server.js",
+    "test": "node --test"
+  }
+}

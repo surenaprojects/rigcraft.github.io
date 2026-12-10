@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e4ff9d"/><stop offset=".52" stop-color="#c7f36b"/><stop offset="1" stop-color="#82a93a"/></linearGradient>
+    <filter id="depth" x="-30%" y="-30%" width="170%" height="180%"><feDropShadow dx="0" dy="1.2" stdDeviation=".7" flood-color="#000" flood-opacity=".6"/></filter>
+  </defs>
+  <g filter="url(#depth)" stroke="#efffc9" stroke-opacity=".64" stroke-width=".45">
+    <rect x="3" y="3" width="12" height="12" rx="2" fill="url(#tile)"/>
+    <rect x="17" y="3" width="12" height="12" rx="2" fill="url(#tile)" opacity=".56"/>
+    <rect x="3" y="17" width="12" height="12" rx="2" fill="url(#tile)" opacity=".56"/>
+    <rect x="17" y="17" width="12" height="12" rx="2" fill="url(#tile)"/>
+  </g>
+  <path d="M5 5h7M19 5h7M5 19h7M19 19h7" fill="none" stroke="#fff" stroke-linecap="round" stroke-opacity=".56" stroke-width=".8"/>
+</svg>

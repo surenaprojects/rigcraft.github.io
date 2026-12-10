@@ -1,0 +1,565 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="theme-color" content="#10120f" />
+    <meta
+      name="description"
+      content="Build a PC with Rigcraft: compare CPUs, GPUs, motherboards, air and liquid coolers, modular power supplies, DDR3–DDR5 RAM, SSDs, and HDDs. Check compatibility and estimate FPS for 260+ games."
+    />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <meta name="application-name" content="Rigcraft" />
+    <meta name="author" content="Surena Projects" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Rigcraft" />
+    <meta property="og:url" content="./" />
+    <meta property="og:title" content="Free PC Builder &amp; Gaming FPS Estimator | Rigcraft" />
+    <meta
+      property="og:description"
+      content="Build a PC with Rigcraft: compare CPUs, GPUs, motherboards, air and liquid coolers, modular power supplies, DDR3–DDR5 RAM, SSDs, and HDDs. Check compatibility and estimate FPS for 260+ games."
+    />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="es_ES" />
+    <meta property="og:locale:alternate" content="ru_RU" />
+    <meta property="og:locale:alternate" content="zh_CN" />
+    <meta property="og:image" content="./social-preview.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Rigcraft PC Builder — build your PC and know it works" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Free PC Builder &amp; Gaming FPS Estimator | Rigcraft" />
+    <meta
+      name="twitter:description"
+      content="Build a PC with Rigcraft: compare CPUs, GPUs, motherboards, air and liquid coolers, modular power supplies, DDR3–DDR5 RAM, SSDs, and HDDs. Check compatibility and estimate FPS for 260+ games."
+    />
+    <meta name="twitter:image" content="./social-preview.png" />
+    <meta name="twitter:image:alt" content="Rigcraft PC Builder — build your PC and know it works" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://cdn.cloudflare.steamstatic.com https://shared.akamai.steamstatic.com https://shared.fastly.steamstatic.com https://www.rockstargames.com https://blz-contentstack-images.akamaized.net https://bnetcmsus-a.akamaihd.net https://egw.news https://gfn.co.kr https://images.launchbox-app.com https://cdn.mobygames.com https://store-images.s-microsoft.com; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'self'; object-src 'none'"
+    />
+    <meta name="referrer" content="no-referrer" />
+    <title>Free PC Builder &amp; Gaming FPS Estimator | Rigcraft</title>
+    <link rel="canonical" href="./" />
+    <link
+      rel="icon"
+      href="./favicon.svg"
+      type="image/svg+xml"
+    />
+    <link rel="icon" href="./icon-192.png" type="image/png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <link rel="manifest" href="./site.webmanifest" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Free PC Builder & Gaming FPS Estimator | Rigcraft",
+        "url": "./",
+        "mainEntityOfPage": "./",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Any",
+        "browserRequirements": "Requires JavaScript",
+        "softwareVersion": "1.0.0",
+        "dateModified": "2026-12-10",
+        "isAccessibleForFree": true,
+        "image": "./social-preview.png",
+        "screenshot": "./social-preview.png",
+        "inLanguage": ["en", "es", "ru", "zh-CN"],
+        "description": "Build a PC with Rigcraft: compare CPUs, GPUs, motherboards, air and liquid coolers, modular power supplies, DDR3–DDR5 RAM, SSDs, and HDDs. Check compatibility and estimate FPS for 260+ games.",
+        "featureList": [
+          "Interactive PC Builder across seven hardware categories",
+          "Search AMD AM3+, AM4, and AM5 plus Intel LGA1150, LGA1151, LGA1200, LGA1700, and LGA1851 motherboards from ASUS, MSI, Gigabyte, ASRock, BIOSTAR, Supermicro, EVGA, and other brands",
+          "Browse air CPU coolers, low-profile and tower heatsinks, and liquid AIO coolers with radiator sizes from 120 mm to 420 mm",
+          "Browse power supplies from legacy ATX models through ATX 3.1, with fully modular, semi-modular, fixed-cable, SFX, and high-wattage options",
+          "Estimated per-game frame rates at 1080p, 1440p, and 4K",
+          "Real-time CPU socket, memory, and PSU compatibility checks",
+          "Desktop RAM catalog covering major brands, DDR3, DDR4, DDR5, 4 GB to 256 GB configurations, and speeds up to 9,600 MT/s for supported CUDIMM overclocking",
+          "Search SSD and HDD families by brand and model, from 128 GB SATA drives to 32 TB high-capacity HDDs",
+          "CPU and GPU bottleneck estimator for 1080p, 1440p, and 4K",
+          "Game-by-game estimated FPS at 720p, 1080p, 2K, and 4K with Steam artwork and progress bars",
+          "Desktop CPU catalog from Intel 10th generation and AMD Ryzen 3000 through current releases",
+          "Graphics card catalog spanning NVIDIA GeForce GTX 10 and RTX series, AMD Radeon RX series, and Intel Arc",
+          "Estimated system power draw calculator",
+          "Animated interactive PC case assembly preview"
+        ],
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "author": {
+          "@type": "Organization",
+          "name": "Surena Projects",
+          "url": "https://surenaprojects.github.io/"
+        }
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is the FPS estimate a benchmark?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. It is a planning estimate based on component scores, per-game weights, and resolution. Real frame rates vary with graphics settings, drivers, CPU limits, and game updates."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does Rigcraft check compatibility?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. It checks CPU socket and platform, motherboard memory type, motherboard form factor, cooler radiator clearance, and recommended PSU wattage as you choose parts."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I build with legacy parts?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The catalog includes older Intel and AMD platforms plus DDR3, DDR4, and DDR5 memory. The compatibility checker keeps CPU generations and memory types paired correctly."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is my build saved?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The build stays in the current browser tab. Theme and language preferences are saved locally when the page is served over HTTP or HTTPS. No account is required."
+            }
+          }
+        ]
+      }
+    </script>
+    <script defer src="./src/catalog.js"></script>
+    <script defer src="./src/calculator.js"></script>
+    <script defer src="./src/i18n.js"></script>
+    <script defer src="./src/game-catalog.js"></script>
+    <script defer src="./src/performance.js"></script>
+    <script defer src="./src/gamepad-core.js"></script>
+    <script defer src="./src/gamepad-ui.js"></script>
+    <script defer src="./src/app.js"></script>
+  </head>
+  <body>
+    <!-- Decorative space scene: stars and galaxies. -->
+    <div class="background-scene" aria-hidden="true">
+      <div class="background-stars background-stars-far"></div>
+      <div class="background-stars background-stars-deep"></div>
+      <div class="background-stars background-stars-near"></div>
+      <svg class="background-galaxies" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+        <defs>
+          <linearGradient id="milky-way-dust" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#08101e" stop-opacity="0" />
+            <stop offset=".3" stop-color="#101525" stop-opacity=".7" />
+            <stop offset=".62" stop-color="#141326" stop-opacity=".58" />
+            <stop offset="1" stop-color="#08101e" stop-opacity="0" />
+          </linearGradient>
+          <radialGradient id="distant-galaxy-glow">
+            <stop offset="0" stop-color="#c5bfff" stop-opacity=".42" />
+            <stop offset="1" stop-color="#6477b6" stop-opacity="0" />
+          </radialGradient>
+        </defs>
+        <g class="milky-way-band" transform="rotate(-19 800 500)">
+          <path d="M-180 559C130 510 329 534 550 490s434-114 646-131 390-7 610 64" fill="none" stroke="url(#milky-way-dust)" stroke-width="76" />
+          <path d="M-140 614c291-66 480-48 693-91s408-100 598-105 383 19 606 88" fill="none" stroke="#b6c4ef" stroke-opacity=".08" stroke-width="3" />
+          <path d="M-80 427c265-32 456-2 660-42s391-96 584-89 389 46 599 111" fill="none" stroke="#e2d9ff" stroke-opacity=".1" stroke-width="2" />
+        </g>
+        <g class="distant-galaxies">
+          <g transform="translate(570 430) rotate(-38)" opacity=".62">
+            <ellipse rx="34" ry="16" fill="url(#distant-galaxy-glow)" />
+            <ellipse rx="23" ry="4" fill="#d9dcf5" fill-opacity=".42" />
+            <circle r="6" fill="#fff0dc" fill-opacity=".55" />
+          </g>
+        </g>
+      </svg>
+    </div>
+    <div class="page-shell">
+      <!-- Site header with branding, language, theme, and the primary action. -->
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Rigcraft home">
+          <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span>rigcraft<span class="brand-period">.</span></span>
+        </a>
+        <div class="header-actions">
+          <!-- Custom listbox lets the language menu animate consistently across browsers. -->
+          <div class="language-picker" id="language-picker">
+            <label class="sr-only" for="language-trigger" data-i18n="languageLabel">Language</label>
+            <button class="language-select" id="language-trigger" type="button" aria-label="Language: EN" aria-haspopup="listbox" aria-expanded="false" aria-controls="language-menu">
+              <span class="language-current">EN</span>
+              <svg class="language-chevron" viewBox="0 0 12 12" aria-hidden="true"><path d="m3 4.5 3 3 3-3"></path></svg>
+            </button>
+            <div class="language-menu" id="language-menu" role="listbox" aria-label="Language" hidden>
+              <button class="language-option" type="button" role="option" data-language="en" aria-selected="true" tabindex="0">EN</button>
+              <button class="language-option" type="button" role="option" data-language="es" aria-selected="false" tabindex="-1">ES</button>
+              <button class="language-option" type="button" role="option" data-language="ru" aria-selected="false" tabindex="-1">RU</button>
+              <button class="language-option" type="button" role="option" data-language="zh-CN" aria-selected="false" tabindex="-1">中文</button>
+            </div>
+          </div>
+          <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light mode">
+            <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <defs>
+                <radialGradient id="sun-surface" cx="32%" cy="27%" r="78%"><stop stop-color="#f5e6b2"/><stop offset=".48" stop-color="#eac56e"/><stop offset="1" stop-color="#cf893a"/></radialGradient>
+                <linearGradient id="sun-rays" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eedcaa"/><stop offset="1" stop-color="#d39643"/></linearGradient>
+                <filter id="sun-depth" x="-50%" y="-50%" width="200%" height="200%"><feDropShadow dx="0" dy="1" stdDeviation="1" flood-color="#9e682c" flood-opacity=".42"/></filter>
+              </defs>
+              <g class="sun-rays" fill="none" stroke="url(#sun-rays)" stroke-linecap="round" stroke-width="1.6">
+                <path d="M12 1.8v2.1M12 20.1v2.1M1.8 12h2.1m16.2 0h2.1M4.78 4.78l1.5 1.5m11.44 11.44 1.5 1.5M19.22 4.78l-1.5 1.5M6.28 17.72l-1.5 1.5"/>
+              </g>
+              <g class="sun-core-group" filter="url(#sun-depth)">
+                <circle class="sun-sphere" cx="12" cy="12" r="6.2" fill="url(#sun-surface)" stroke="#fff0b5" stroke-opacity=".7" stroke-width=".6"/>
+                <ellipse class="sun-glint" cx="9.8" cy="9.6" rx="2.3" ry="1.2" fill="#f6e8be" fill-opacity=".46" transform="rotate(-35 9.8 9.6)"/>
+              </g>
+            </svg>
+            <svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <defs>
+                <linearGradient id="moon-surface" x1=".2" y1=".1" x2=".9" y2=".95"><stop stop-color="#f2f6ff"/><stop offset=".52" stop-color="#c4d2ec"/><stop offset="1" stop-color="#7184a5"/></linearGradient>
+                <radialGradient id="moon-crater" cx="35%" cy="30%"><stop stop-color="#61728f" stop-opacity=".12"/><stop offset="1" stop-color="#52637e" stop-opacity=".48"/></radialGradient>
+                <filter id="moon-depth" x="-50%" y="-50%" width="200%" height="200%"><feDropShadow dx="0" dy="1.2" stdDeviation="1" flood-color="#050a13" flood-opacity=".8"/></filter>
+              </defs>
+              <g class="moon-body-group" filter="url(#moon-depth)">
+                <path class="moon-body" d="M20.15 14.55A8.35 8.35 0 0 1 9.45 3.85 8.55 8.55 0 1 0 20.15 14.55Z" fill="url(#moon-surface)" stroke="#f5f8ff" stroke-opacity=".68" stroke-width=".55"/>
+                <circle class="moon-crater crater-one" cx="13.2" cy="8.5" r="1.15" fill="url(#moon-crater)"/>
+                <circle class="moon-crater crater-two" cx="16.15" cy="12.1" r=".78" fill="url(#moon-crater)"/>
+                <circle class="moon-crater crater-three" cx="11.9" cy="14.6" r=".58" fill="url(#moon-crater)"/>
+                <path class="moon-glint" d="M9.6 5.2a6.8 6.8 0 0 0-2.2 3.1" fill="none" stroke="#fff" stroke-linecap="round" stroke-opacity=".72" stroke-width=".8"/>
+              </g>
+            </svg>
+          </button>
+          <a class="header-cta" href="#builder"><span data-i18n="startBuilding">Start building</span><span aria-hidden="true">↗</span></a>
+        </div>
+      </header>
+
+      <!-- Main page content. -->
+      <main>
+        <!-- Hero section introducing the PC builder. -->
+        <section class="hero" aria-labelledby="page-title">
+          <div class="hero-copy">
+            <div class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="heroEyebrow">YOUR NEXT BUILD STARTS HERE</span></div>
+            <h1 id="page-title"><span data-i18n="heroTitleA">Build your</span><br /><span class="title-accent" data-i18n="heroTitleB">PC.</span></h1>
+            <p class="hero-description" data-i18n="heroDescription">Pick your parts. We’ll take care of the compatibility and help you find the right balance.</p>
+            <a class="hero-link" href="#builder"><span data-i18n="exploreBuild">Explore your build</span><span class="arrow-circle" aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 16 16" focusable="false"><path d="M8 3.25v9.5m-4-4 4 4 4-4" /></svg></span></a>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="art-glow"></div>
+            <div class="art-orbit orbit-one"></div>
+            <div class="art-orbit orbit-two"></div>
+            <div class="pc-tower">
+              <div class="tower-top"></div>
+              <div class="tower-side">
+                <div class="tower-glass">
+                  <div class="fan fan-one"><span></span></div>
+                  <div class="fan fan-two"><span></span></div>
+                  <div class="fan fan-three"><span></span></div>
+                  <div class="gpu-bar"></div>
+                  <div class="ram-stick"></div>
+                </div>
+                <div class="tower-bottom">
+                  <div></div><div></div><div></div><div></div><div></div>
+                </div>
+              </div>
+              <div class="art-label label-one"><span></span> <span data-i18n="artLabelGpu">GPU READY</span></div>
+              <div class="tower-foot"></div>
+              <div class="art-label label-two"><span data-i18n="artLabelBuilt">BUILT YOUR WAY</span> <b>✳</b></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Builder section for selecting parts and reviewing the build. -->
+        <section class="builder-section" id="builder" aria-labelledby="builder-title">
+          <div class="section-heading">
+            <div>
+              <div class="section-kicker" data-i18n="builderKicker">THE CONFIGURATOR</div>
+              <h2 id="builder-title" data-i18n="builderTitle">Your build, your rules.</h2>
+            </div>
+            <div class="build-count"><span class="count-dot"></span><span id="selected-count">0 / 7</span><span data-i18n="componentsSelected">components selected</span></div>
+          </div>
+
+          <div class="builder-tabs" role="tablist" aria-label="Builder sections">
+            <button class="builder-tab" id="builder-tab" type="button" role="tab" aria-selected="true" aria-controls="builder-panel" tabindex="0" data-i18n="builderTab">PC Builder</button>
+            <button class="builder-tab" id="performance-tab" type="button" role="tab" aria-selected="false" aria-controls="performance-panel" tabindex="-1" data-i18n="performanceTab" disabled>Performance</button>
+          </div>
+          <div class="builder-tab-panel" id="builder-panel" role="tabpanel" aria-labelledby="builder-tab" tabindex="0">
+          <div class="builder-layout">
+            <!-- Component selection panel. -->
+            <div class="parts-panel">
+              <div class="parts-panel-heading">
+                <span data-i18n="components">COMPONENTS</span>
+                <span data-i18n="selectParts">Select your parts</span>
+              </div>
+              <div class="parts-list" id="parts-list" aria-live="polite">
+                <button class="part-row" type="button" data-category="cpu"><span class="part-icon" aria-hidden="true"></span><span><span class="part-label">Processor</span><span class="part-name">Choose</span></span><span class="part-spec"></span><span class="part-chevron" aria-hidden="true">›</span></button>
+                <button class="part-row" type="button" data-category="gpu"><span class="part-icon" aria-hidden="true"></span><span><span class="part-label">Graphics card</span><span class="part-name">Choose</span></span><span class="part-spec"></span><span class="part-chevron" aria-hidden="true">›</span></button>
+                <button class="part-row" type="button" data-category="memory"><span class="part-icon" aria-hidden="true"></span><span><span class="part-label">Memory</span><span class="part-name">Choose</span></span><span class="part-spec"></span><span class="part-chevron" aria-hidden="true">›</span></button>
+                <button class="part-row" type="button" data-category="storage"><span class="part-icon" aria-hidden="true"></span><span><span class="part-label">Storage</span><span class="part-name">Choose</span></span><span class="part-spec"></span><span class="part-chevron" aria-hidden="true">›</span></button>
+                <button class="part-row" type="button" data-category="motherboard"><span class="part-icon" aria-hidden="true"></span><span><span class="part-label">Motherboard</span><span class="part-name">Choose</span></span><span class="part-spec"></span><span class="part-chevron" aria-hidden="true">›</span></button>
+                <button class="part-row" type="button" data-category="psu"><span class="part-icon" aria-hidden="true"></span><span><span class="part-label">Power supply</span><span class="part-name">Choose</span></span><span class="part-spec"></span><span class="part-chevron" aria-hidden="true">›</span></button>
+                <button class="part-row" type="button" data-category="cooler"><span class="part-icon" aria-hidden="true"></span><span><span class="part-label">CPU cooler</span><span class="part-name">Choose</span></span><span class="part-spec"></span><span class="part-chevron" aria-hidden="true">›</span></button>
+              </div>
+              <noscript><p class="noscript-note">Enable JavaScript to build a PC, check compatibility, and view estimated game FPS.</p></noscript>
+            </div>
+
+            <!-- Interactive visualization of the assembled PC. -->
+            <section class="assembly-card" aria-labelledby="assembly-title">
+              <div class="assembly-heading">
+                <div>
+                  <div class="section-kicker" data-i18n="assemblyKicker">LIVE ASSEMBLY</div>
+                  <h3 id="assembly-title" data-i18n="assemblyTitle">Interactive case assembly</h3>
+                </div>
+                <div class="assembly-progress"><span class="assembly-live-dot"></span><strong id="assembly-count">0 / 7</strong><span data-i18n="assemblyInstalled">installed</span></div>
+              </div>
+              <div class="assembly-stage" id="assembly-stage" aria-hidden="true">
+                <div class="assembly-orbit orbit-a"></div>
+                <div class="assembly-orbit orbit-b"></div>
+                <div class="assembly-ground"></div>
+                <div class="assembly-case">
+                  <div class="assembly-case-volume">
+                    <div class="assembly-case-io" aria-hidden="true">
+                      <i class="io-power-button"></i>
+                      <i class="io-usb-a"></i>
+                      <i class="io-usb-c"></i>
+                      <i class="io-audio-jack"></i>
+                      <i class="io-mic-jack"></i>
+                    </div>
+                    <div class="assembly-window">
+                      <div class="assembly-interior">
+                        <div class="assembly-components">
+                          <div class="assembly-empty-tray"><i></i><i></i><i></i><i></i><i></i><i></i><span></span></div>
+                          <div class="assembly-node assembly-board" data-assembly-part="motherboard"><span>MB</span></div>
+                          <svg class="assembly-cable-routes" viewBox="0 0 100 140" preserveAspectRatio="none" focusable="false" aria-hidden="true">
+                            <g class="cable-route cable-main">
+                              <path class="cable-sleeve" d="M 86 110 C 93 104 92 95 87 90 L 82 87 C 78 85 77 80 77 74"></path>
+                              <path class="cable-thread" d="M 86 110 C 93 104 92 95 87 90 L 82 87 C 78 85 77 80 77 74"></path>
+                            </g>
+                            <g class="cable-route cable-cpu">
+                              <path class="cable-sleeve" d="M 86 110 C 94 102 92 88 87 82 L 87 18 C 87 11 82 8 76 8 L 67 8 C 62 8 62 13 62 20 L 62 39"></path>
+                              <path class="cable-thread" d="M 86 110 C 94 102 92 88 87 82 L 87 18 C 87 11 82 8 76 8 L 67 8 C 62 8 62 13 62 20 L 62 39"></path>
+                            </g>
+                            <g class="cable-route cable-gpu">
+                              <path class="cable-sleeve" d="M 86 110 C 93 103 93 94 90 89 L 84 87"></path>
+                              <path class="cable-thread" d="M 86 110 C 93 103 93 94 90 89 L 84 87"></path>
+                            </g>
+                            <g class="cable-route cable-storage">
+                              <path class="cable-sleeve" d="M 84 111 C 75 119 61 120 50 117 C 45 116 43 112 43 108"></path>
+                              <path class="cable-thread" d="M 84 111 C 75 119 61 120 50 117 C 45 116 43 112 43 108"></path>
+                            </g>
+                            <g class="cable-route cable-sata-data">
+                              <path class="cable-sleeve" d="M 75 82 C 75 91 69 96 61 100 C 55 103 51 106 46 109"></path>
+                              <path class="cable-thread" d="M 75 82 C 75 91 69 96 61 100 C 55 103 51 106 46 109"></path>
+                            </g>
+                            <g class="cable-route cable-cooler">
+                              <path class="cable-sleeve" d="M 62 48 C 67 44 70 40 74 34"></path>
+                              <path class="cable-thread" d="M 62 48 C 67 44 70 40 74 34"></path>
+                            </g>
+                          </svg>
+                          <div class="assembly-node assembly-cpu" data-assembly-part="cpu"><span>CPU</span></div>
+                          <div class="assembly-node assembly-memory" data-assembly-part="memory" data-module-count="2"><i></i><i></i><i></i><i></i><span>RAM</span></div>
+                          <div class="assembly-node assembly-cooler" data-assembly-part="cooler">
+                            <div class="air-cooler-model">
+                              <div class="air-cooler-tower"><i></i><i></i><i></i><i></i><b></b></div>
+                            </div>
+                            <div class="water-cooler-model">
+                              <div class="water-radiator"><i></i><i></i></div>
+                              <div class="water-tube water-tube-one"></div>
+                              <div class="water-tube water-tube-two"></div>
+                              <div class="water-pump"><i></i></div>
+                            </div>
+                          </div>
+                          <div class="assembly-node assembly-gpu" data-assembly-part="gpu"><i></i><i></i><i></i><span>GPU</span></div>
+                          <div class="assembly-node assembly-storage" data-assembly-part="storage"><span>SSD</span></div>
+                          <div class="assembly-node assembly-psu" data-assembly-part="psu"><i class="psu-fan"></i><span>PSU</span><i class="psu-ac-inlet"></i></div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="assembly-front-vents"><i></i><i></i><i></i><i></i><i></i></div>
+                    <div class="assembly-power-light"></div>
+                  </div>
+                  <div class="assembly-case-foot assembly-foot-left"></div>
+                  <div class="assembly-case-foot assembly-foot-right"></div>
+                </div>
+                <div class="assembly-scan"></div>
+              </div>
+              <div class="assembly-caption">
+                <span class="assembly-caption-icon" aria-hidden="true">↳</span>
+                <div class="assembly-caption-copy">
+                  <span class="section-kicker" id="assembly-category" data-i18n="assemblyDefaultLabel">EMPTY CASE</span>
+                  <strong id="assembly-part-name" data-i18n="assemblyDefaultPart">No components installed yet</strong>
+                  <span id="assembly-part-spec" data-i18n="assemblyHint">Choose a component to start your build.</span>
+                </div>
+              </div>
+              <div class="sr-only" id="assembly-status" role="status" aria-live="polite"></div>
+            </section>
+
+            <!-- Performance estimate and build summary panels. -->
+            <aside class="insights-column" id="performance">
+              <!-- Estimated CPU and GPU balance for the selected resolution. -->
+              <section class="performance-card">
+                <div class="card-topline">
+                  <div>
+                    <div class="card-eyebrow"><span class="live-dot"></span><span data-i18n="liveEstimate">LIVE ESTIMATE</span></div>
+                    <h3 data-i18n="bottleneckTitle">Bottleneck estimate</h3>
+                  </div>
+                  <svg class="bottleneck-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="M4.5 16.5a8.5 8.5 0 1 1 15 0"/>
+                    <path d="m12 13 4.25-4.25"/>
+                    <circle cx="12" cy="13" r="1.35"/>
+                    <path d="M7 18h10"/>
+                  </svg>
+                </div>
+                <div class="bottleneck-display">
+                  <div class="gauge" id="bottleneck-gauge" role="img" aria-label="Estimated bottleneck: 0 percent">
+                    <div class="gauge-inner"><span id="bottleneck-value">0</span><span class="gauge-percent">%</span></div>
+                  </div>
+                  <div class="bottleneck-copy">
+                    <span class="status-pill" id="bottleneck-status" data-i18n="balanced">Well balanced</span>
+                    <p id="bottleneck-description" data-i18n="balancedDescription">Your CPU and GPU are working in sync.</p>
+                  </div>
+                </div>
+                <div class="resolution-row">
+                  <label for="resolution" data-i18n="resolutionLabel">Target resolution</label>
+                  <select id="resolution" class="resolution-select">
+                    <option value="720p">720p</option>
+                    <option value="1080p">1080p</option>
+                    <option value="1440p" selected>2K (1440p)</option>
+                    <option value="4k">4K</option>
+                  </select>
+                </div>
+                <div class="estimate-note" data-i18n="estimateDisclaimer">An estimate, not a benchmark. Real results vary by game and settings.</div>
+              </section>
+
+              <!-- Estimated power draw, memory, compatibility, and reset controls. -->
+              <section class="summary-card">
+                <div class="summary-heading"><h3 data-i18n="buildSummary">Build summary</h3><span class="summary-icon" aria-hidden="true">↗</span></div>
+                <div class="summary-divider"></div>
+                <div class="summary-metrics">
+                  <div><span class="metric-icon power-icon">ϟ</span><span data-i18n="estimatedDraw">Estimated draw</span><strong id="power-draw">— W</strong></div>
+                  <div><span class="metric-icon">▦</span><span data-i18n="memory">Memory</span><strong id="memory-total">— GB</strong></div>
+                </div>
+                <div class="compatibility" id="compatibility-status" role="status">
+                  <span class="compatibility-check" id="compatibility-icon">✓</span>
+                  <span id="compatibility-text" data-i18n="compatible">All selected parts are compatible.</span>
+                </div>
+                <button class="reset-button" id="reset-build" type="button"><span aria-hidden="true">↺</span><span data-i18n="resetBuild">Reset build</span></button>
+              </section>
+            </aside>
+          </div>
+          </div>
+          <section class="game-performance-panel" id="performance-panel" role="tabpanel" aria-labelledby="performance-tab" tabindex="0" hidden>
+            <div class="game-performance-heading">
+              <div><div class="section-kicker" data-i18n="performanceKicker">GAME PERFORMANCE</div><h3 data-i18n="performanceTitle">Estimated game FPS</h3></div>
+              <label class="performance-resolution-control"><span data-i18n="resolutionLabel">Resolution</span>
+                <select id="performance-resolution-select" class="resolution-select" aria-label="Performance resolution">
+                  <option value="720p">720p</option><option value="1080p">1080p</option><option value="1440p" selected>2K (1440p)</option><option value="4k">4K</option>
+                </select>
+              </label>
+            </div>
+            <p class="game-performance-note" data-i18n="performanceDisclaimer">FPS figures are estimates based on your selected CPU, GPU, and resolution. Actual results vary by graphics settings, drivers, and game updates.</p>
+            <div class="game-filter-toolbar">
+              <label class="game-search-control">
+                <span class="visually-hidden" data-i18n="gameSearchLabel">Search games</span>
+                <input id="game-search" type="search" autocomplete="off" data-i18n-placeholder="gameSearchPlaceholder" placeholder="Search 260+ games by name or genre" aria-controls="game-performance-list">
+              </label>
+              <label class="game-filter-control"><span data-i18n="gameGenreFilter">Genre</span>
+                <select class="game-filter-select" id="game-genre-filter"><option value="" data-i18n="allGenres">All genres</option></select>
+              </label>
+              <label class="game-filter-control"><span data-i18n="gameSortFilter">Sort by</span>
+                <select class="game-filter-select" id="game-sort-filter">
+                  <option value="featured" data-i18n="sortFeatured">Featured</option><option value="name-asc" data-i18n="sortNameAsc">Name: A to Z</option><option value="name-desc" data-i18n="sortNameDesc">Name: Z to A</option>
+                  <option value="fps-desc" data-i18n="sortFpsHigh">FPS: highest first</option><option value="fps-asc" data-i18n="sortFpsLow">FPS: lowest first</option><option value="release-desc" data-i18n="sortReleaseNewest">Release: newest first</option><option value="release-asc" data-i18n="sortReleaseOldest">Release: oldest first</option>
+                </select>
+              </label>
+              <label class="game-filter-control"><span data-i18n="gameReleaseFilter">Release date</span>
+                <select class="game-filter-select" id="game-release-filter">
+                  <option value="all" data-i18n="releaseAll">Any date</option><option value="upcoming" data-i18n="releaseUpcoming">Upcoming</option><option value="2026" data-i18n="release2026">2026</option><option value="2025" data-i18n="release2025">2025</option><option value="2024" data-i18n="release2024">2024</option><option value="before-2024" data-i18n="releaseBefore2024">Before 2024</option><option value="unknown" data-i18n="releaseUnknown">Date not listed</option>
+                </select>
+              </label>
+            </div>
+            <p class="game-search-status" id="game-search-status" aria-live="polite"></p>
+            <div class="game-performance-grid" id="game-performance-list" aria-live="polite"></div>
+          </section>
+        </section>
+
+        <!-- Crawlable guide and FAQ that explain the compatibility model. -->
+        <section class="guide-section" id="guide" aria-labelledby="guide-title">
+          <div class="section-heading">
+            <div>
+              <div class="section-kicker" data-i18n="guideKicker">BUILDING GUIDE</div>
+              <h2 id="guide-title" data-i18n="guideTitle">How to plan a compatible gaming PC</h2>
+            </div>
+          </div>
+          <p class="guide-intro" data-i18n="guideIntro">Rigcraft turns seven component choices into a complete build. These are the checks that matter most before you buy.</p>
+          <div class="guide-grid">
+            <article class="guide-card">
+              <span class="guide-number" aria-hidden="true">01</span>
+              <h3 data-i18n="guideStep1Title">Start with the motherboard</h3>
+              <p data-i18n="guideStep1Body">The CPU socket and memory generation decide what fits. Choose the board first, then filter processors and RAM that match it.</p>
+            </article>
+            <article class="guide-card">
+              <span class="guide-number" aria-hidden="true">02</span>
+              <h3 data-i18n="guideStep2Title">Balance CPU and GPU</h3>
+              <p data-i18n="guideStep2Body">Match the processor and graphics card to your target resolution. The bottleneck estimate flags large mismatches at 1080p, 1440p, and 4K.</p>
+            </article>
+            <article class="guide-card">
+              <span class="guide-number" aria-hidden="true">03</span>
+              <h3 data-i18n="guideStep3Title">Leave power and cooling headroom</h3>
+              <p data-i18n="guideStep3Body">Add up the estimated draw, pick a power supply with spare capacity, and confirm the cooler and radiator fit the motherboard and case.</p>
+            </article>
+          </div>
+          <div class="faq-block">
+            <h3 data-i18n="faqTitle">Frequently asked questions</h3>
+            <details>
+              <summary data-i18n="faq1Question">Is the FPS estimate a benchmark?</summary>
+              <p data-i18n="faq1Answer">No. It is a planning estimate based on component scores, per-game weights, and resolution. Real frame rates vary with graphics settings, drivers, CPU limits, and game updates.</p>
+            </details>
+            <details>
+              <summary data-i18n="faq2Question">Does Rigcraft check compatibility?</summary>
+              <p data-i18n="faq2Answer">Yes. It checks CPU socket and platform, motherboard memory type, motherboard form factor, cooler radiator clearance, and recommended PSU wattage as you choose parts.</p>
+            </details>
+            <details>
+              <summary data-i18n="faq3Question">Can I build with legacy parts?</summary>
+              <p data-i18n="faq3Answer">Yes. The catalog includes older Intel and AMD platforms plus DDR3, DDR4, and DDR5 memory. The compatibility checker keeps CPU generations and memory types paired correctly.</p>
+            </details>
+            <details>
+              <summary data-i18n="faq4Question">Is my build saved?</summary>
+              <p data-i18n="faq4Answer">The build stays in the current browser tab. Theme and language preferences are saved locally when the page is served over HTTP or HTTPS. No account is required.</p>
+            </details>
+          </div>
+        </section>
+      </main>
+
+      <!-- Footer with the site tagline and copyright. -->
+      <footer class="footer">
+        <a class="brand footer-brand" href="#"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>rigcraft<span class="brand-period">.</span></span></a>
+        <span class="footer-copyright"><span data-i18n="copyrightNotice">© 2026 RIGCRAFT. All rights reserved. Visit</span> <a class="footer-link" href="https://surenaprojects.github.io/" target="_blank" rel="noopener noreferrer">Surena Projects</a><span data-i18n="footerPeriod">.</span></span>
+        <span class="footer-note" data-i18n="footerNote">Thoughtful builds. No guesswork.</span>
+      </footer>
+    </div>
+
+    <!-- Dialog for searching and selecting component options. -->
+    <dialog class="picker-dialog" id="picker-dialog" aria-labelledby="picker-title">
+      <div class="picker-header">
+        <div><div class="section-kicker" data-i18n="pickerKicker">MAKE IT A MATCH</div><h2 id="picker-title"></h2></div>
+        <button class="dialog-close" id="close-picker" type="button" aria-label="Close picker">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7 10 10M17 7 7 17"></path></svg>
+        </button>
+      </div>
+      <label class="search-box"><span aria-hidden="true">⌕</span><input id="part-search" type="search" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="picker-options" /><kbd>ESC</kbd></label>
+      <fieldset class="memory-module-control" id="memory-module-control" hidden>
+        <legend data-i18n="memoryModulesLabel">Installed RAM modules</legend>
+        <button type="button" data-memory-count="1" data-i18n="oneMemoryModule">1 module</button>
+        <button type="button" data-memory-count="2" data-i18n="twoMemoryModules">2 modules</button>
+        <button type="button" data-memory-count="4" data-i18n="fourMemoryModules">4 modules</button>
+      </fieldset>
+      <div class="picker-options" id="picker-options" role="listbox" aria-labelledby="picker-title"></div>
+      <button class="picker-load-more" id="picker-load-more" type="button" hidden data-i18n="showMoreParts">Show more options</button>
+    </dialog>
+    <!-- Temporary status messages for user feedback. -->
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
